@@ -904,6 +904,16 @@
 		</apparelRequired>
 		<specificApparelRequirements>
 			<li>
+				<bodyPartGroup>Feet</bodyPartGroup>
+				<apparelLayer>OnSkin</apparelLayer>
+				<requiredTag>Anneli_YoRHa_Scanner</requiredTag>
+			</li>
+			<li>
+				<bodyPartGroup>Feet</bodyPartGroup>
+				<apparelLayer>Middle</apparelLayer>
+				<requiredTag>Anneli_YoRHa_Scanner</requiredTag>
+			</li>
+			<li>
 				<apparelDef>Anneli_YoRHa_LongGlovesYoRHa</apparelDef>
 				<colorGenerator Class="ColorGenerator_Options">
 					<options>
